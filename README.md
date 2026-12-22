@@ -1,4 +1,4 @@
-안녕하세요! 👋
+안녕하세요! 코딩 뉴비에요! 👋
 
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=kyesang&utm_content=farm">
 <img
